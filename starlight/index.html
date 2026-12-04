@@ -207,31 +207,31 @@
 <div class="wrap">
 
   <div class="notice" id="notice">
-    <span class="notice__tag">v1.42</span>
+    <span class="notice__tag">v1.60</span>
     <span class="notice__text">守护进程启动脚本重做：按 <code>pm path</code> 解析真实 APK 路径、解析失败写日志退出、进程名固定为 <code>guang-daemon</code>，日志统一在 <code>/data/local/tmp/guang-daemon.log</code>。</span>
     <a class="notice__link" href="#whats-new">看更新 →</a>
   </div>
 
   <div class="top">
     <a class="top__home" href="/">← 回 NekoType 官网</a>
-    <span class="top__badge">v1.42 · 4.38 MB · minSdk 26</span>
+    <span class="top__badge">v1.60 · 4.38 MB · minSdk 26</span>
   </div>
 
   <header class="hero">
     <p class="hero__welcome">Welcome to Mist Unveils Infinite Tomorrows !</p>
     <img class="hero__icon" src="icon-192.png" alt="光 · 实验室 图标" width="96" height="96" />
     <h1 class="hero__name">光 · 实验室</h1>
-    <p class="hero__tag">Android 系统级权限工具箱<span class="hero__tag-ver"> · v1.42</span></p>
+    <p class="hero__tag">Android 系统级权限工具箱<span class="hero__tag-ver"> · v1.60</span></p>
 
     <p class="hero__slogan">科技不再是高高在上，而是服务于人民</p>
     <p class="hero__slogan2"><span class="nowrap">让科技触手可及，</span><span class="nowrap">终极 Android 工具箱</span></p>
 
     <!-- 主下载 = GitHub Release 直链（官方发布地址）；备用 = 官网直链（国内较快）。两个地址同一个文件 -->
     <div class="cta">
-      <a class="btn btn--pri" id="dlMain" href="https://github.com/Yukstarlight/guang-lab/releases/download/v1.42/GuangLab-1.42.apk" rel="noopener">
+      <a class="btn btn--pri" id="dlMain" href="https://github.com/Yukstarlight/guang-lab/releases/download/v1.60/GuangLab-1.60.apk" rel="noopener">
         下载 APK<span class="btn__meta">4.38 MB</span>
       </a>
-      <a class="btn btn--ghost" href="https://github.com/Yukstarlight/NekoType-web/releases/download/guanglab-1.42/GuangLab-1.42.apk" rel="noopener">
+      <a class="btn btn--ghost" href="https://github.com/Yukstarlight/NekoType-web/releases/download/guanglab-1.60/GuangLab-1.60.apk" rel="noopener">
         备用直链
       </a>
     </div>
@@ -244,8 +244,15 @@
 
 
   <section class="sec" id="whats-new">
-    <span class="sec__kicker">1.42 更新</span>
-    <h2>守护进程启动脚本重做</h2>
+    <span class="sec__kicker">1.60</span>
+    <h2>版本 1.60（versionCode 61）</h2>
+    <ul class="ticks" style="margin-top:22px">
+      <li>安装包 4,593,528 字节（4.38 MB），与 1.42 体积相同。</li>
+      <li>包名 <code>com.guang.lab</code>，minSdk 26 / targetSdk 34，Android 8.0 及以上。</li>
+      <li>签名与 1.42 一致，可直接覆盖安装，不需要先卸载。</li>
+    </ul>
+    <h3 style="margin-top:30px">1.42 的更新记录</h3>
+    <p class="hero__note" style="margin-top:10px">守护进程启动脚本重做</p>
     <ul class="ticks" style="margin-top:22px">
       <li><b>按真实 APK 路径启动</b>：脚本用 <code>pm path com.guang.lab</code> 解析当前安装包，找不到就在日志里写明原因并退出，不再用写死的路径。</li>
       <li><b>进程名固定</b>：以 <code>--nice-name=guang-daemon</code> 运行，<code>ps</code> 里一眼能认出来。</li>
@@ -341,31 +348,61 @@
     </div>
   </section>
 
+  <section class="sec" id="history">
+    <span class="sec__kicker">历史版本</span>
+    <h2>旧版保留，链接不变</h2>
+    <p class="sec__lead">新版发布不会影响旧版地址。已装 1.42 的设备无需升级，需要回退时直接下旧包安装。</p>
+    <table style="margin-top:22px">
+      <tr><th>版本</th><th>体积</th><th>下载</th></tr>
+      <tr>
+        <td><b>1.42</b>（versionCode 43）</td>
+        <td>4,593,108 字节（4.38 MB）</td>
+        <td>
+          <a href="https://github.com/Yukstarlight/guang-lab/releases/download/v1.42/GuangLab-1.42.apk">主仓库</a>
+          　·　<a href="https://github.com/Yukstarlight/NekoType-web/releases/download/guanglab-1.42/GuangLab-1.42.apk">备用</a>
+        </td>
+      </tr>
+      <tr>
+        <td>1.40</td>
+        <td>4,593,108 字节</td>
+        <td><a href="https://github.com/Yukstarlight/NekoType-web/releases/download/guanglab-1.40/GuangLab-1.40.apk">备用</a></td>
+      </tr>
+      <tr>
+        <td>1.39</td>
+        <td>4,576,724 字节</td>
+        <td><a href="https://github.com/Yukstarlight/NekoType-web/releases/download/guanglab-1.39/GuangLab-1.39.apk">备用</a></td>
+      </tr>
+    </table>
+    <p class="hero__note" style="margin-top:14px">
+      1.42 的 SHA-256：<code>00a3cc87c951cd52cadf47645ac00ba33157143a64801ceb4bc88065455df2a8</code>　·　MD5：<code>b8b4c346718427705e799134d3a19cf2</code>
+    </p>
+  </section>
+
   <section class="sec" id="verify">
     <span class="sec__kicker">文件校验</span>
     <h2>下载完对一下指纹</h2>
     <div class="verify">
       <div class="verify__row">
         <span>SHA-256</span>
-        <code id="sha">00a3cc87c951cd52cadf47645ac00ba33157143a64801ceb4bc88065455df2a8</code>
+        <code id="sha">9d8966f88bd051c32c272ad40dbaa5021d27789dc56fe1859874b29f02764d2e</code>
         <button class="copy" data-copy="sha">复制</button>
       </div>
       <div class="verify__row">
         <span>MD5</span>
-        <code id="md5">b8b4c346718427705e799134d3a19cf2</code>
+        <code id="md5">f933800183f0043d97f5f346cce0f9f5</code>
         <button class="copy" data-copy="md5">复制</button>
       </div>
     </div>
     <table style="margin-top:18px">
       <tr><th>项目</th><th>值</th></tr>
-      <tr><td>文件名</td><td><code>GuangLab-1.42.apk</code></td></tr>
-      <tr><td>大小</td><td>4,593,108 字节（4.38 MB）</td></tr>
-      <tr><td>版本</td><td>1.42（versionCode 43）</td></tr>
+      <tr><td>文件名</td><td><code>GuangLab-1.60.apk</code></td></tr>
+      <tr><td>大小</td><td>4,593,528 字节（4.38 MB）</td></tr>
+      <tr><td>版本</td><td>1.60（versionCode 61）</td></tr>
       <tr><td>系统要求</td><td>Android 8.0+（minSdk 26），targetSdk 34</td></tr>
       <tr><td>申请权限</td><td><code>CHANGE_COMPONENT_ENABLED_STATE</code>、<code>QUERY_ALL_PACKAGES</code>、<code>moe.shizuku.manager.permission.API_V23</code>、<code>INTERNET</code></td></tr>
     </table>
     <p class="hero__note" style="margin-top:16px">
-      Windows：<code>certutil -hashfile GuangLab-1.42.apk SHA256</code>　·　macOS / Linux：<code>shasum -a 256 GuangLab-1.42.apk</code>
+      Windows：<code>certutil -hashfile GuangLab-1.60.apk SHA256</code>　·　macOS / Linux：<code>shasum -a 256 GuangLab-1.60.apk</code>
     </p>
   </section>
 
@@ -392,6 +429,6 @@
     });
   });
 </script>
-  <script src="../assets/js/swarm.js?v=2.9.1.62" defer data-swarm-auto data-swarm-targets=".hero__welcome, .hero__icon, .hero__name, .hero__tag, .hero__slogan, .hero__slogan2"></script>
+  <script src="../assets/js/swarm.js?v=2.9.1.64" defer data-swarm-auto data-swarm-targets=".hero__welcome, .hero__icon, .hero__name, .hero__tag, .hero__slogan, .hero__slogan2"></script>
 </body>
 </html>
