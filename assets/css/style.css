@@ -1445,7 +1445,8 @@ html.is-ready .hero__copy {
 
 /* ---------- 概念片 ---------- */
 .film{margin:0; border:1px solid var(--border); border-radius:16px; overflow:hidden; background:#000;}
-.film__v{display:block; width:100%; height:auto; aspect-ratio:16/9; background:#000;}
+.film__ratio{position:relative; width:100%; aspect-ratio:16/9; background:#000;}
+.film__ratio iframe{position:absolute; inset:0; width:100%; height:100%; border:0; display:block;}
 @media (max-width:640px){
   .film{border-radius:12px;}
 }
