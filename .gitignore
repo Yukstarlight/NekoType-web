@@ -13,6 +13,3 @@ Thumbs.db
 *.tmp
 *.log
 *.zip
-
-# 宣传片走 Release 资产，不进仓库
-assets/video/
