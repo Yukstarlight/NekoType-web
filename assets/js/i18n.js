@@ -85,6 +85,10 @@
   const EN = {
     'NekoType · 全平台通用文本处理工具': 'NekoType · A cross-platform text processing tool',
     '原理': 'How it works',
+  '概念片': 'Concept film',
+  '38 秒': '38 seconds',
+  '（1080p · 英文旁白 · 有声音）': '(1080p · English narration · with sound)',
+  '当前浏览器不支持内嵌播放，可直接下载：': 'Inline playback is not supported in this browser. Download the file instead:',
     '试一试': 'Try it',
     '特性': 'Features',
     '更多': 'More',

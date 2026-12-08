@@ -1442,3 +1442,10 @@ html.is-ready .hero__copy {
   font: 700 10px/1.4 var(--font-mono, ui-monospace, monospace); white-space: nowrap;
   transition: opacity .2s ease; pointer-events: none;
 }
+
+/* ---------- 概念片 ---------- */
+.film{margin:0; border:1px solid var(--border); border-radius:16px; overflow:hidden; background:#000;}
+.film__v{display:block; width:100%; height:auto; aspect-ratio:16/9; background:#000;}
+@media (max-width:640px){
+  .film{border-radius:12px;}
+}
