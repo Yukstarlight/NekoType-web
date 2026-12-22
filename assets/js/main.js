@@ -362,16 +362,18 @@ function kbdTick() {
 }
 if (!reduceMotion && kbdOut) { kbdTick(); }
 
-/* ---------------- QQ 群复制 ---------------- */
-$('#qqGroup').addEventListener('click', async () => {
-  const qq = '1007865515';
-  try { await navigator.clipboard.writeText(qq); toast(TF('已复制 QQ 群号：%s', qq)); }
-  catch (e) {
-    const ta = document.createElement('textarea');
-    ta.value = qq; document.body.appendChild(ta); ta.select();
-    try { document.execCommand('copy'); toast(TF('已复制 QQ 群号：%s', qq)); } catch (e2) { toast(TF('QQ 群号：%s', qq)); }
-    ta.remove();
-  }
+/* ---------------- QQ 群复制（每个 [data-qq] 各自复制自己的号） ---------------- */
+document.querySelectorAll('[data-qq]').forEach((el) => {
+  el.addEventListener('click', async () => {
+    const qq = el.dataset.qq;
+    try { await navigator.clipboard.writeText(qq); toast(TF('已复制 QQ 群号：%s', qq)); }
+    catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = qq; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast(TF('已复制 QQ 群号：%s', qq)); } catch (e2) { toast(TF('QQ 群号：%s', qq)); }
+      ta.remove();
+    }
+  });
 });
 
 /* ============================================================
